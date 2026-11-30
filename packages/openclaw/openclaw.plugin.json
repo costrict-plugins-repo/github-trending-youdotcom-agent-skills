@@ -1,0 +1,39 @@
+{
+  "id": "you",
+  "name": "You.com",
+  "description": "You.com skill pack with MCP setup metadata and a You.com-backed web search provider.",
+  "version": "1.9.0",
+  "skills": ["./skills"],
+  "mcpServers": {
+    "you": {
+      "transport": "streamable-http",
+      "url": "https://api.you.com/mcp"
+    },
+    "you-finance": {
+      "transport": "streamable-http",
+      "url": "https://api.you.com/mcp/finance"
+    },
+    "you-research": {
+      "transport": "streamable-http",
+      "url": "https://api.you.com/mcp/research"
+    },
+    "you-discover": {
+      "transport": "streamable-http",
+      "url": "https://api.you.com/mcp?profile=discover"
+    }
+  },
+  "setup": {
+    "providers": [
+      {
+        "id": "you",
+        "envVars": ["YDC_API_KEY"]
+      }
+    ],
+    "requiresRuntime": false
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
